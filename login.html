@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Festival Gastronômico 2026</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary: #4a2810; /* Marrom chocolate profundo */
+        --secondary: #d48c46; /* Dourado caramelo/crocante */
+        --accent: #efa752; /* Tom de mel vivo */
+        --bg-warm: #fffdf9; /* Creme aquecido */
+        --dark: #201207; /* Quase preto quente */
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      /* Background gastronômico elegante e suave */
+      .login-body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background:
+          radial-gradient(
+            circle at 10% 20%,
+            rgba(239, 167, 82, 0.12),
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            rgba(214, 140, 70, 0.1),
+            transparent 45%
+          ),
+          linear-gradient(180deg, #fff9ee 0%, var(--bg-warm) 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .login-wrapper {
+        width: 100%;
+        max-width: 440px;
+      }
+
+      /* Card com bordas suaves e sombra leve de grife */
+      .login-card {
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 40px 35px;
+        box-shadow: 0 20px 50px rgba(74, 40, 16, 0.06);
+        border: 1px solid rgba(74, 40, 16, 0.04);
+        animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .login-title {
+        font-family: "Playfair Display", serif;
+        font-weight: 800;
+        color: var(--primary);
+        font-size: 1.65rem;
+        letter-spacing: -0.5px;
+      }
+
+      .login-subtitle {
+        font-size: 0.95rem;
+        opacity: 0.75;
+        line-height: 1.5;
+      }
+
+      /* Customização elegante dos inputs do Bootstrap */
+      .input-group {
+        border: 1px solid rgba(74, 40, 16, 0.12);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        background: #fff;
+      }
+
+      .input-group:focus-within {
+        border-color: var(--secondary);
+        box-shadow: 0 0 0 4px rgba(212, 140, 70, 0.15);
+      }
+
+      .input-group-text {
+        border: none;
+        background-color: transparent !important;
+        color: var(--primary);
+        opacity: 0.6;
+        padding-left: 18px;
+        padding-right: 10px;
+      }
+
+      .form-control {
+        border: none;
+        border-radius: 0;
+        padding: 14px 14px 14px 5px;
+        font-size: 0.95rem;
+        color: var(--dark);
+        background-color: transparent;
+      }
+
+      .form-control:focus {
+        box-shadow: none;
+        background-color: transparent;
+      }
+
+      /* Botão principal robusto e refinado */
+      .btn-primary {
+        background: var(--primary);
+        border: none;
+        border-radius: 16px;
+        padding: 16px;
+        font-weight: 700;
+        font-size: 1rem;
+        color: white;
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-primary:hover {
+        background: var(--secondary);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(212, 140, 70, 0.25);
+      }
+
+      .btn-primary:active {
+        transform: translateY(0);
+      }
+
+      /* Links alternativos */
+      .link-cadastro {
+        color: var(--secondary) !important;
+        transition: color 0.2s ease;
+      }
+
+      .link-cadastro:hover {
+        color: var(--primary) !important;
+      }
+    </style>
+  </head>
+  <body class="login-body">
+    <div
+      class="container d-flex justify-content-center align-items-center min-vh-100 login-wrapper"
+    >
+      <div class="login-card">
+        <h4 class="text-center login-title mb-3">
+          Bem-vindo ao Festival Gastronômico 2026
+        </h4>
+
+        <p class="text-center text-muted login-subtitle mb-4">
+          Faça login para marcar suas visitas, colecionar selos e disputar o
+          ranking de delícias gastronômicas.
+        </p>
+
+        <form id="loginForm">
+          <div class="mb-3">
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-envelope"></i>
+              </span>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="Seu e-mail"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-lock"></i>
+              </span>
+              <input
+                type="password"
+                id="password"
+                class="form-control"
+                placeholder="Sua senha"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="d-grid mt-2">
+            <button type="submit" class="btn btn-primary" id="loginButton">
+              <span class="btn-content">
+                <i class="bi bi-box-arrow-in-right me-2"></i>
+                Entrar no Festival
+              </span>
+
+              <span class="btn-loading d-none">
+                <span class="spinner-border spinner-border-sm me-2"></span>
+                Autenticando...
+              </span>
+            </button>
+
+            <a
+              href="reset.html"
+              class="small text-decoration-none link-cadastro text-center mt-4"
+            >
+              Esqueceu a senha?
+            </a>
+          </div>
+        </form>
+
+        <div class="mt-3 text-center" id="loginError"></div>
+
+        <p class="mt-4 text-center small text-muted">
+          Ainda não está participando?<br>
+          <a
+            href="register.html"
+            class="fw-bold text-decoration-none link-cadastro"
+          >
+            Cadastre-se gratuitamente
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <script type="module">
+      import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm";
+
+      // Configurações do Supabase mantidas intactas
+      const SUPABASE_URL = "https://lfdhbrtkypmydljiiqvb.supabase.co";
+      const SUPABASE_KEY = "sb_publishable_I2WOUePuX1zdAhyNbDCs9w_GPZCaJG5";
+
+      window.supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="login.js"></script>
+  </body>
+</html>

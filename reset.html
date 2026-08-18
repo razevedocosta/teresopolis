@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esqueci minha senha - Festival Gastronômico 2026</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary: #4a2810; /* Marrom chocolate profundo */
+        --secondary: #d48c46; /* Dourado caramelo/crocante */
+        --accent: #efa752; /* Tom de mel vivo */
+        --bg-warm: #fffdf9; /* Creme aquecido */
+        --dark: #201207; /* Quase preto quente */
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      /* Background gastronômico elegante e acolhedor */
+      .login-body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background:
+          radial-gradient(
+            circle at 10% 20%,
+            rgba(239, 167, 82, 0.12),
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            rgba(214, 140, 70, 0.1),
+            transparent 45%
+          ),
+          linear-gradient(180deg, #fff9ee 0%, var(--bg-warm) 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        transition:
+          opacity 0.4s ease,
+          transform 0.4s ease;
+      }
+
+      /* Wrapper garante centralização real */
+      .login-wrapper {
+        width: 100%;
+        max-width: 440px;
+      }
+
+      /* Card com bordas suaves e sombra leve premium */
+      .login-card {
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 40px 35px;
+        box-shadow: 0 20px 50px rgba(74, 40, 16, 0.06);
+        border: 1px solid rgba(74, 40, 16, 0.04);
+        animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .login-title {
+        font-family: "Playfair Display", serif;
+        font-weight: 800;
+        color: var(--primary);
+        font-size: 1.65rem;
+        letter-spacing: -0.5px;
+      }
+
+      .login-subtitle {
+        font-size: 0.95rem;
+        opacity: 0.75;
+        line-height: 1.5;
+      }
+
+      /* Customização elegante e moderna dos inputs do Bootstrap */
+      .input-group {
+        border: 1px solid rgba(74, 40, 16, 0.12);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        background: #fff;
+      }
+
+      .input-group:focus-within {
+        border-color: var(--secondary);
+        box-shadow: 0 0 0 4px rgba(212, 140, 70, 0.15);
+      }
+
+      .input-group-text {
+        border: none;
+        background-color: transparent !important;
+        color: var(--primary);
+        opacity: 0.6;
+        padding-left: 18px;
+        padding-right: 10px;
+      }
+
+      .form-control {
+        border: none;
+        border-radius: 0;
+        padding: 14px 14px 14px 5px;
+        font-size: 0.95rem;
+        color: var(--dark);
+        background-color: transparent;
+      }
+
+      .form-control:focus {
+        box-shadow: none;
+        background-color: transparent;
+      }
+
+      /* Botão principal robusto e refinado */
+      .btn-primary {
+        background: var(--primary);
+        border: none;
+        border-radius: 16px;
+        padding: 16px;
+        font-weight: 700;
+        font-size: 1rem;
+        color: white;
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-primary:hover {
+        background: var(--secondary);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(212, 140, 70, 0.25);
+      }
+
+      .btn-primary:active {
+        transform: translateY(0);
+      }
+
+      /* Links alternativos */
+      .link-login {
+        color: var(--secondary) !important;
+        transition: color 0.2s ease;
+      }
+
+      .link-login:hover {
+        color: var(--primary) !important;
+      }
+
+      /* Desktop padrão toast */
+      #toastContainer {
+        bottom: 20px;
+        right: 20px;
+      }
+
+      /* Mobile centralizado toast */
+      @media (max-width: 768px) {
+        #toastContainer {
+          left: 50%;
+          bottom: 20px;
+          right: auto;
+          transform: translateX(-50%);
+        }
+
+        #emailToast {
+          min-width: 90vw;
+        }
+      }
+
+      /* Customização do Toast Sucesso para ornar com a paleta */
+      .toast.text-bg-success {
+        background: linear-gradient(
+          135deg,
+          #27ae60 0%,
+          #219653 100%
+        ) !important;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(39, 174, 96, 0.2);
+      }
+
+      /* Fade-out suave da página */
+      .fade-out {
+        opacity: 0;
+        transform: scale(0.98);
+        transition:
+          opacity 0.4s ease,
+          transform 0.4s ease;
+      }
+    </style>
+  </head>
+  <body class="login-body">
+    <div
+      class="container d-flex justify-content-center align-items-center min-vh-100 login-wrapper"
+    >
+      <div class="login-card">
+        <h4 class="text-center login-title mb-2">Encontre sua conta</h4>
+
+        <p class="text-center text-muted login-subtitle mb-4">
+          Insira seu número de celular e, email usado no cadastro para recuperar
+          a senha.
+        </p>
+
+        <form id="resetForm">
+          <div class="mb-3">
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-phone"></i>
+              </span>
+              <input
+                type="text"
+                id="phone"
+                class="form-control"
+                placeholder="(99) 99999-9999"
+                maxlength="15"
+                inputmode="numeric"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="input-group">
+              <span class="input-group-text">
+                <i class="bi bi-envelope"></i>
+              </span>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="Seu e-mail"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="d-grid gap-2 mt-3">
+            <button type="submit" class="btn btn-primary" id="resetButton">
+              <span class="btn-content"> Recuperar senha </span>
+            </button>
+          </div>
+        </form>
+
+        <div
+          id="resetError"
+          class="alert mt-3 d-none small p-2 text-center"
+          role="alert"
+          style="border-radius: 12px; color:brown;"
+        ></div>
+
+        <div
+          id="resetSuccess"
+          class="allert mt-3 d-none small p-2"
+          role="alert"
+          style="border-radius: 12px; color:#219653;"
+        ></div>
+
+        <p class="mt-4 text-center small text-muted">
+          Já tem uma conta?
+          <a href="login.html" class="fw-bold text-decoration-none link-login">
+            Faça login aqui
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div id="toastContainer" class="toast-container position-fixed p-3">
+      <div
+        id="emailToast"
+        class="toast align-items-center text-bg-success border-0"
+        role="alert"
+      >
+        <div class="d-flex">
+          <div class="toast-body py-3 ps-3">
+            <i class="bi bi-patch-check-fill me-2"></i> Conta criada com
+            sucesso! Faça o login e aproveite o festival.
+          </div>
+          <button
+            type="button"
+            class="btn-close btn-close-white me-2 m-auto"
+            data-bs-dismiss="toast"
+          ></button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module">
+      import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm";
+
+      // Configurações do Supabase mantidas perfeitamente funcionais
+      const SUPABASE_URL = "https://lfdhbrtkypmydljiiqvb.supabase.co";
+      const SUPABASE_KEY = "sb_publishable_I2WOUePuX1zdAhyNbDCs9w_GPZCaJG5";
+
+      window.supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="reset.js"></script>
+  </body>
+</html>

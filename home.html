@@ -1,0 +1,182 @@
+<!-- Total de Locais Visitados -->
+<div class="container">
+  <div class="row g-2 mb-3">
+    <!-- Locais -->
+    <div class="col-4 col-md-4">
+      <div
+        class="card text-center shadow-sm border-0 resumo-card square-card bg-locais text-dark"
+      >
+        <div
+          class="card-body d-flex flex-column align-items-center justify-content-center"
+        >
+          <i class="bi bi-geo-alt-fill fs-2 mb-2 resumo-icon"></i>
+          <small class="d-block">Locais</small>
+          <h3 class="fw-bold" id="totalLocais">0</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pontuação -->
+    <div class="col-4 col-md-4">
+      <div
+        class="card text-center shadow-sm border-0 resumo-card square-card bg-pontuacao text-dark"
+      >
+        <div
+          class="card-body d-flex flex-column align-items-center justify-content-center"
+        >
+          <i class="bi bi-star-fill fs-2 mb-2 resumo-icon"></i>
+          <small class="d-block">Pontuação</small>
+          <h3 class="fw-bold" id="pontuacaoUsuario">0</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ranking -->
+    <div class="col-4 col-md-4">
+      <div
+        class="card text-center shadow-sm border-0 resumo-card square-card bg-ranking text-dark"
+      >
+        <div
+          class="card-body d-flex flex-column align-items-center justify-content-center"
+        >
+          <i class="bi bi-trophy-fill fs-2 mb-2 resumo-icon"></i>
+          <small class="d-block">Ranking</small>
+          <h3 class="fw-bold" id="rankingUsuario">0º</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Progresso -->
+<div class="container">
+  <div
+    class="card border-0 shadow-sm mb-3"
+    style="border-radius: 24px; font-size: 0.9rem"
+  >
+    <div class="card-body">
+      <div class="d-flex justify-content-between">
+        <h6><i class="bi bi-battery-half"></i> Progresso no Festival</h6>
+        <span class="festival-badge" id="festivalBadge">
+          0 de 0 visitadas
+        </span>
+      </div>
+
+      <div class="progress mt-2">
+        <div id="festivalProgress" class="progress-bar" style="width: 0%"></div>
+      </div>
+
+      <small id="festivalTexto" class="text-muted"> Carregando... </small>
+    </div>
+  </div>
+</div>
+
+<!-- Recomendação -->
+<div class="container">
+  <div
+    class="card border-0 shadow-sm mb-3"
+    style="border-radius: 24px; font-size: 0.9rem"
+  >
+    <div class="card-body">
+      <div class="next-stop">
+        <div class="next-stop-content">
+          <h6 class="fw-bold d-flex align-items-center justify-content-between">
+            <span class="next-stop-title">
+              <i class="bi bi-geo-alt-fill"></i> Próxima parada
+            </span>
+
+            <span class="next-stop-label" id="recomendacaoLabel">
+              baseada na sua localização
+            </span>
+          </h6>
+
+          <div class="next-stop-info">
+            <div>
+              <h6 id="proximaPadariaNome" class="mb-1 mt-2">Carregando...</h6>
+
+              <small id="proximaPadariaDistancia" class="text-muted">
+                Buscando localização...
+              </small>
+            </div>
+
+            <img id="proximaPadariaImagem" src="pin.png" alt="Padaria" />
+          </div>
+        </div>
+      </div>
+
+      <button id="btnLocalizacao" class="btn-location mt-4">
+        <i class="bi bi-map"></i>
+        Ver localização
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Locais mais visitados -->
+<div class="container">
+  <div
+    class="container mb-3 bg-white p-4 shadow-sm"
+    style="border-radius: 24px; font-size: 0.9rem"
+  >
+    <h6 class="fw-bold"><i class="bi bi-fire"></i> Locais mais visitados</h6>
+
+    <section id="ultimosLocais" class="mb-4"></section>
+  </div>
+</div>
+
+<!-- Comunidade -->
+<div class="container">
+  <div
+    class="card border-0 shadow-sm mb-3"
+    style="border-radius: 24px; font-size: 0.9rem"
+  >
+    <div class="card-body">
+      <h6 class="community-title">
+        <i class="bi bi-people-fill"></i>
+        Comunidade
+      </h6>
+
+      <div class="community-stats">
+        <div class="community-item">
+          <span class="community-value" id="totalParticipantes">0</span>
+          <span class="community-label">Participantes</span>
+        </div>
+
+        <div class="community-item">
+          <span class="community-value" id="totalVisitas">0</span>
+          <span class="community-label">Visitas registradas</span>
+        </div>
+
+        <div class="community-item">
+          <span class="community-value" id="totalLocaisComunidade">0</span>
+          <span class="community-label">Locais participantes</span>
+        </div>
+
+        <div class="community-item">
+          <span class="community-value" id="visitasHoje">0</span>
+          <span class="community-label">Visitas hoje</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Histórico -->
+<div class="container">
+  <div
+    class="container mb-3 bg-white p-4 shadow-sm"
+    style="border-radius: 24px; font-size: 0.9rem"
+  >
+    <h6 class="fw-bold">
+      <i class="bi bi-clock-history"></i> Últimas Atividades
+    </h6>
+
+    <section id="ultimasAtividades" class="mb-4"></section>
+  </div>
+</div>
+
+<div class="container">
+  <div class="festival-banner">
+    <div class="overlay"></div>
+  </div>
+</div>

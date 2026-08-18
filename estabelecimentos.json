@@ -1,0 +1,167 @@
+[
+  {
+    "nome": "Urikana Hotel",
+    "endereco": "Estrada Ibiporanga, 2151 - Parque Imbuí, Teresópolis",
+    "horario": "Segunda a sexta-feira das 6h30 às 19h; sábado das 6h30 às 18h",
+    "telefone": ["(21) 98764-1858"],
+    "instagram": "urikanahotel",
+    "sabores": ["French Rack de Cordeiro e Fondue de Chocolate"],
+    "descricao": "Carré de cordeiro grelhado, finalizado com redução de vinho do Porto. Acompanha purê de batata baroa com azeite trufado e aspargos grelhados na manteiga. Sobremesa fondue de chocolates com frutas da estação.",
+    "latitude": -22.381811942482617,
+    "longitude": -42.99301510376772
+  },
+  {
+    "nome": "Restaurante Caldo de Piranha",
+    "endereco": "Rua Ver. José Elías Zaquem, 305 - Agriões, Teresópolis",
+    "horario": "Segunda-feira das 5h à 0h; terça-feira a sábado 24h por dia; domingo até às 22h",
+    "telefone": ["(21) 2742-2881 / (21) 99364-4919"],
+    "sabores": ["Sopa Leão Veloso"],
+    "instagram": "restaurantecaldodepiranha",
+    "descricao": "Tradicional sopa leão veloso feita com legumes e frutos do mar.",
+    "latitude": -22.4219482502696, 
+    "longitude": -42.983097530857194
+  },
+  {
+    "nome": "Imperador do Fogo",
+    "endereco": "Rua Alfredo Rebelo Filho, 660 - Alto, Teresópolis",
+    "horario": "Quarta à Sábado das 18h às 23h, Domingo 12h às 20h",
+    "telefone": ["(21) 96918-6154"],
+    "sabores": ["Fondue de Picanha"],
+    "instagram": "imperadordofogo",
+    "descricao": "A tábua acompanha picanha defumada com lenha frutífera, linguiça toscana, pão de queijo e creme de queijo. Serve até 2 pessoas.",
+    "latitude": -22.441153717589234, 
+    "longitude": -42.97785651839496
+  },
+  {
+    "nome": "Cult Coffee and Books",
+    "endereco": "Rua Pref. Sebastião Teixeira, 41 - Várzea, Teresópolis",
+    "horario": "Segunda a sexta-feira 12:30h às 18:30h",
+    "telefone": ["(21) 97364-5244"],
+    "sabores": ["Chocokinder"],
+    "instagram": "cultcoffeeandbooks",
+    "descricao": "Chocolate quente finalizado com chantily e kinder chocolate.",
+    "latitude": -22.412763724205547,  
+    "longitude": -42.96454962883594
+  },
+  {
+    "nome": "Cena Risotteria",
+    "endereco": "Rua Heitor de Moura Estevão, 468 - Várzea, Teresópolis",
+    "horario": "Segunda a sexta-feira das 6h30 às 19h30; sábado das 6h30 às 18h",
+    "telefone": ["(21) 97741-2898"],
+    "sabores": ["Lasanha de Cupim"],
+    "instagram": "cenarisotteria",
+    "descricao": "Tradicional lasanha com bastante queijo e ragu de cupim de longo cozimento, finalizado com bechamel cremoso e molho roti.",
+    "latitude": -22.4059411644519, 
+    "longitude": -42.96706010486404
+  },
+  {
+    "nome": "Viva Itália",
+    "endereco": "Av. Oliveira Botelho, 617 - Alto, Teresópolis",
+    "horario": "Segunda a sábado das 18h às 23h",
+    "telefone": ["(21) 99552-0316"],
+    "sabores": ["Polenta Italiana"],
+    "instagram": "vivaitalia.teresopolis",
+    "descricao": "Polenta italiana ao grana padano com costela e agrião.",
+    "latitude": -22.440407490704597, 
+    "longitude": -42.980085904862946
+  },
+  {
+    "nome": "Recanto Centro Gastronômico",
+    "endereco": "Av. Feliciano Sodré, 221 - Várzea, Teresópolis",
+    "horario": "Segunda a sexta-feira das 6h30 às 20h; sábado das 7h às 19h30",
+    "telefone": ["(21) 99955-6849"],
+    "sabores": ["Rodízio de fondue"],
+    "instagram": "centrogastronomicorecanto",
+    "descricao": "Fondue de queijo com pães; Fondue de óleo quente, com carne, camarão, frango e molhos; Fondue de chocolate, frutas, biscoitos, waffles e marshmallow. Reposição à vontade.",
+    "latitude": -22.420910089990453, 
+    "longitude": -42.976277204863756
+  },
+  {
+    "nome": "Mad Garden",
+    "endereco": "Rua Tietê, 329 - Alto, Teresópolis",
+    "horario": "Segunda a quinta a partir das 18h, Sexta a domingo a partir das 12h",
+    "telefone": ["(21) 99834-8032"],
+    "sabores": ["Lasanha de Cupim Braseado"],
+    "instagram": "madgardenbr",
+    "descricao": "Lasanha artesanal de cupim braseado, servida com creme de parmesão, molho rôti e salsa trufada.",
+    "latitude": -22.43352152465923, 
+    "longitude": -42.97636021835556
+  },
+  {
+    "nome": "Mad Vagão",
+    "endereco": "Avenida Lucio Meira, 833 - Várzea, Teresópolis",
+    "horario": "Segunda a quinta a partir das 18h e sexta, sábado e domingo a partir das 12h.",
+    "telefone": ["(21) 99851-9577"],
+    "sabores": ["Risoto de Costela Braseada"],
+    "instagram": "madvagao",
+    "descricao": "Risoto cremoso finalizado com parmesão, costela desfiada ao próprio molho e crispy de alho poró.",
+    "latitude": -22.407710404703927, 
+    "longitude": -42.9662311337
+  },
+  {
+    "nome": "Manjeiricão Casa de Pizza",
+    "endereco": "Rua Flavio Bortoluzzi de Souza, 314 - Alto, Teresópolis",
+    "horario": "Segunda a sábado das 18h às 23h",
+    "telefone": ["(21) 99992-7798"],
+    "sabores": ["Inverno nas Nuvens"],
+    "instagram": "manjericaocasadepizza",
+    "descricao": "Menu completo com pizza com queijo Conquista da Serra Morena, shitake Urupê e alho poró refogado na manteiga, pimenta biquinho e tomilho, acompanhado de Spritz de Ponkan e Tiramisù.",
+    "latitude": -22.444727189753372, 
+    "longitude": -42.97888310486288
+  },
+  {
+    "nome": "Gaia Gastronomia",
+    "endereco": "Rua Renato Miranda 314 - Alto, Teresópolis",
+    "horario": "Quarta a Domingo das 08h às 23h",
+    "telefone": ["(21) 99052-2092"],
+    "sabores": ["Caprese Confit"],
+    "instagram": "gaiagastronomia_",
+    "descricao": "Risoto de tomate, finalizado com manteiga de ervas, espuma de requeijão, molho pesto, tarê e tomate confit.",
+    "latitude": -22.449157295031476, 
+    "longitude":  -42.981223521811216
+  },
+  {
+    "nome": "Allegro Pizzeria e Caffè",
+    "endereco": "R. Carmela Dutra, 306 - Agriões, Teresópolis",
+    "horario": "Quarta a Domingo das 17:30h às 23h",
+    "telefone": ["(21) 2742-0007"],
+    "sabores": ["Zuppa di Pomodoro"],
+    "instagram": "allegroteresopolis",
+    "descricao": "Creme de pomodoro com muçarela de búfala e torradas.",
+    "latitude": -22.42014961792461, 
+    "longitude": -42.976358886507796
+  },
+  {
+    "nome": "Donna Tê",
+    "endereco": "Praça Baltazar da Silveira, 65 - Centro, Teresópolis",
+    "horario": "Terça a Sábado das 09h às 19:30, Domingo das 09h às 19h",
+    "telefone": ["(47) 3041-0869"],
+    "sabores": ["Toast Brulée"],
+    "instagram": "donnatecafenapraca",
+    "descricao":"Torrada amanteigada com açúcar cristal gratinado, acompanha chá ou café espresso.",
+    "latitude": -22.412417276324778, 
+    "longitude": -42.96544914683753
+  },
+  {
+    "nome": "Burrata Bistrô",
+    "endereco": "Av. Oliveira Botelho, 456 - Alto, Teresópolis",
+    "horario": "Terça à sexta-feira das 11:45h às 16h, Sábado e Domingo das 12h00 às 17h",
+    "telefone": ["(21) 97537-2420"],
+    "sabores": ["Stinco de Vitelo"],
+    "instagram": "burrata.bistro",
+    "descricao":"Stinco de vitelo acompanhado de polenta mole.",
+    "latitude": -22.439094395184334, 
+    "longitude": -42.980064957671445
+  },
+  {
+    "nome": "Chocolate do Frade",
+    "endereco": "Av. Oliveira Botelho, 620 - Alto, Teresópolis",
+    "horario": "Quarta a Domingo das 12h às 19:45h",
+    "telefone": ["(47) 3323-4721"],
+    "sabores": ["Cannoli do Frade"],
+    "instagram": "chocolatedofrade",
+    "descricao": "Um doce de waffle com Nutella e farofa de avelãs.",
+    "latitude": -22.44029856578008,
+    "longitude": -42.98026963276881
+  }
+]
