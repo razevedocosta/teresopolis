@@ -112,7 +112,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     try {
       const res = await fetch(
-        "https://lfdhbrtkypmydljiiqvb.supabase.co/functions/v1/reset-password",
+        "https://xrqvoxfsgsfaolmadfje.supabase.co/functions/v1/reset-password",
         {
           method: "POST",
           headers: {
