@@ -320,12 +320,12 @@ function renderizarLocais(locais, visitadosMap) {
                  style="width: 55px; height: 55px; border: 1px solid rgba(74, 40, 16, 0.08);" />
           </div>
 
-          <!-- SABORES -->
+          <!-- PRATOS -->
           ${
             local.sabores
               ? `
-              <div class="mb-2">
-                <span class="categoria-label">Sabores</span>
+              <div class="mb-0">
+                <span class="categoria-label">Prato do Festival</span>
                 <p class="categoria-text mb-0">
                   ${
                     Array.isArray(local.sabores)
@@ -338,10 +338,23 @@ function renderizarLocais(locais, visitadosMap) {
               : ""
           }
 
+          <!-- DESCRIÇÃO -->
+          ${
+            local.descricao
+              ? `
+                <p class="categoria-text mb-2">
+                  ${local.descricao}
+                </p>
+            `
+              : ""
+          }
+
           <!-- ENDEREÇO -->
           ${
             local.endereco
               ? `
+              <div class="mb-0">
+                <span class="categoria-label">Endereço</span>
               <div class="endereco-wrapper mb-3">
                 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(local.endereco)}"
                   target="_blank"
@@ -350,6 +363,7 @@ function renderizarLocais(locais, visitadosMap) {
                   <i class="bi bi-geo-alt-fill me-2"></i>
                   ${local.endereco}
                 </a>
+              </div>
               </div>
             `
               : ""
@@ -1028,7 +1042,7 @@ async function atualizarProgressoFestival(progresso) {
 
   texto.textContent =
     faltam > 0
-      ? `Faltam ${faltam} padarias para completar sua jornada.`
+      ? `Faltam ${faltam} pratos para completar sua jornada.`
       : "🎉 Parabéns! Você completou o festival.";
 }
 
@@ -1057,7 +1071,7 @@ async function carregarSelos(progresso) {
         </h6>
 
         <small class="text-muted">
-          ${concluidas} de ${total} padarias visitadas
+          ${concluidas} de ${total} restaurantes visitados
         </small>
 
         <div class="progress mt-2" style="height:6px;">
@@ -1290,17 +1304,15 @@ function mostrarErro(btn) {
 async function carregarAtividades(limit = 10) {
   if (!window.supabase) return;
 
-  // busca últimas visitas com relação ao local (nome)
   const { data, error } = await supabase
     .from("checkins")
-    .select(
-      `
+    .select(`
       created_at,
       user_id,
+      local_id,
       locais ( nome ),
       profiles ( nome )
-    `,
-    )
+    `)
     .order("created_at", { ascending: false })
     .limit(limit);
 
@@ -1310,13 +1322,21 @@ async function carregarAtividades(limit = 10) {
   }
 
   const container = document.getElementById("ultimasAtividades");
+
   if (!container) return;
+
   container.innerHTML = "";
 
   (data || []).forEach((atividade, index) => {
     const usuario = atividade.profiles?.nome || "Usuário";
-    const local = atividade.locais?.nome || `Local #${atividade.local_id}`;
-    const dataVisita = new Date(atividade.created_at).toLocaleString("pt-BR", {
+
+    const local =
+      atividade.locais?.nome ||
+      `Local #${atividade.local_id}`;
+
+    const dataVisita = new Date(
+      atividade.created_at
+    ).toLocaleString("pt-BR", {
       dateStyle: "short",
       timeStyle: "short",
     });
@@ -1326,20 +1346,22 @@ async function carregarAtividades(limit = 10) {
     div.className =
       "atividade anim-card d-flex align-items-start gap-2 border-bottom p-2 mb-1 fade-in-up";
 
-    // atraso progressivo (efeito cascata)
     div.style.animationDelay = `${index * 0.05}s`;
 
     div.innerHTML = `
-    <div>
       <div>
-        <strong>${escapeHtml(usuario)}</strong> visitou 
-        <strong>${escapeHtml(local)}</strong>
+        <div>
+          <strong>${escapeHtml(usuario)}</strong> visitou
+          <strong>${escapeHtml(local)}</strong>
+        </div>
+
+        <div>
+          <small class="text-muted">
+            ${dataVisita}
+          </small>
+        </div>
       </div>
-      <div>
-        <small class="text-muted">${dataVisita}</small>
-      </div>
-    </div>
-  `;
+    `;
 
     container.appendChild(div);
   });
@@ -1591,7 +1613,7 @@ function renderizarPrimeiraVisita() {
 
   const btn = document.getElementById("btnLocalizacao");
 
-  btn.textContent = "Explorar Padarias";
+  btn.textContent = "Explorar Restaurantes";
 
   btn.onclick = () => {
     loadPage("locais");

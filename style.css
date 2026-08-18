@@ -201,13 +201,6 @@ header {
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-main .card {
-  background: var(--card-bg);
-  border: 1px solid rgba(0, 72, 76, 0.12) !important;
-  border-radius: 8px !important;
-  box-shadow: 0 8px 20px rgba(0, 72, 76, 0.06) !important;
-}
-
 .local:hover, .clean-card:hover {
   background: #fffdf8;
   box-shadow: 0 16px 30px rgba(0, 72, 76, 0.12);
@@ -681,7 +674,7 @@ input:checked + .slider:before { transform: translateX(24px); }
 .next-stop-info img {
   width: 72px;
   height: 72px;
-  border-radius: 8px;
+  border-radius: 18px;
   object-fit: cover;
   flex-shrink: 0;
   box-shadow: 0 6px 16px rgba(0,0,0,.12);
